@@ -1,7 +1,7 @@
-# CS 162: Intro to Computer Science II, Oregon State University
-## Spring 2025 Course Portfolio Project
+# CS 162: Intro to Computer Science II
+## Course Portfolio Project
+Oregon State University, Spring 2025
 
----
 ## Project Requirements
 Write a class named **AnimalGame** for playing an animal-themed abstract board game, described below.
 
