@@ -1,5 +1,8 @@
-# portfolio-project
+# CS 162: Intro to Computer Science II, Oregon State University
+## Spring 2025 Course Portfolio Project
 
+---
+## Project Requirements
 Write a class named **AnimalGame** for playing an animal-themed abstract board game, described below.
 
 One side's pieces are colored tangerine and the other side's pieces are colored amethyst (you don't need to display any colors, but having names for the two sides will help us talk about them) You will need to keep track of which player's turn it is. The tangerine player moves first.
