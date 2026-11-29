@@ -1,4 +1,4 @@
-# Author: Kristin Christensen
+# Author: KJ Christensen
 # GitHub username: chri-kris
 # Date: 2025-05-26
 # Description: This program defines an animal-themed abstract board game
