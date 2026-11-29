@@ -1,7 +1,10 @@
 # CS 162 Course Portfolio Project
-Intro to Computer Science II, Oregon State University, Spring 2025
-
-This program is a Python implementation of an abstract board game demonstrating the OOP principles of encapsulation, abstraction, and inheritance.
+Intro to Computer Science II, Oregon State University, Spring 2025\
+\
+Project Title: Animal Game\
+Implementation: Python\
+\
+This program is an implementation of an abstract board game demonstrating the OOP principles of encapsulation, abstraction, and inheritance.
 
 ## Project Requirements
 Write a class named **AnimalGame** for playing an animal-themed abstract board game, described below.
